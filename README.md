@@ -12,7 +12,7 @@ I wrote a small script that scrolls the lecture list 100 pixels at a time when y
 
 https://github.com/user-attachments/assets/8379f9ac-b557-42f8-82a4-81a37b0a9b57
 
-## How to use it on Mac
+## How I got it working on my MacBook Neo
 
 1. Open a Udemy course in Safari and make sure the Course content sidebar is open.
 2. Go to Safari → Settings → Advanced and enable Show features for web developers.
@@ -24,4 +24,8 @@ Refreshing the page clears the fix. Repeat steps 3–5 to turn it back on.
 
 ## What I tested
 
-I tried this in Safari on my Mac. I haven't tested Chrome or Firefox yet, and I don't use Windows lol.
+I used my MacBook Neo (13-inch, A18 Pro) running macOS Tahoe 26.6.
+
+I had the same scrolling issue in Safari 26.6 and Firefox. I've only tried the fix in Safari, where it worked.
+
+I haven't tested Chrome yet, and I don't use Windows lol.
