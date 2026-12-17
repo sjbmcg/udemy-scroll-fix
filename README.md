@@ -4,13 +4,13 @@
 
 I was trying to scroll through the lecture list on Udemy using the arrow keys. Even with my cursor over the sidebar, Safari kept scrolling the whole page.
 
-[Watch the problem](./problem.mov)
+https://github.com/user-attachments/assets/e85c85c5-d589-4a4a-ba28-ee1f040ab614
 
 ## The fix
 
 I wrote a small script that scrolls the lecture list 100 pixels at a time when you press ↑ or ↓ with the cursor over the sidebar. Move the cursor away and the arrow keys work as usual.
 
-[Watch the fix](./fix.mov)
+https://github.com/user-attachments/assets/8379f9ac-b557-42f8-82a4-81a37b0a9b57
 
 ## How to use it on Mac
 
